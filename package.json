@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vite": "^7.3.7"
+    "vite": "^7.3.8"
   },
   "devDependencies": {
     "@vitejs/plugin-basic-ssl": "^2.1.0"
